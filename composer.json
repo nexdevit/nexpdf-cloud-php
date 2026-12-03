@@ -1,0 +1,22 @@
+{
+    "name": "nexdevit/nexpdf-cloud",
+    "description": "Client for the NexPDF Cloud API: convert, OCR, merge, redact, encrypt and build PDFs over HTTP.",
+    "type": "library",
+    "license": "proprietary",
+    "keywords": ["pdf", "nexpdf", "ocr", "docx", "xlsx", "api-client"],
+    "homepage": "https://nexpdf.dev/docs/cloud",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "Nexdevit\\NexPdfCloud\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Nexdevit\\NexPdfCloud\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
